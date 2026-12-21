@@ -16,7 +16,7 @@
       "name": "dev-workflow",
       "source": "./plugins/dev-workflow",
       "description": "Development workflow commands (commit, orchestrate, safe-implementation, test-ui) and skills (nano-banana image generation)",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "development"
     },
     {
