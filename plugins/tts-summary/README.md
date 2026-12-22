@@ -5,14 +5,14 @@ A Claude Code plugin that speaks a one-sentence summary of what Claude did after
 ## How it works
 
 After Claude finishes a task, this hook:
-1. Reads the conversation transcript
-2. Sends the last assistant message to OpenRouter (Claude 3.5 Haiku) for a one-sentence summary
+1. Reads the last assistant message from the hook input
+2. Sends it to OpenRouter (Claude 3.5 Haiku) for a one-sentence summary
 3. Speaks the summary aloud using `edge-tts`
 
 ## Prerequisites
 
 - **[edge-tts](https://github.com/rany2/edge-tts)**: `pip install edge-tts`
-- **Audio player** (one of): `mpv`, `ffplay`, or `mpg123`
+- **Audio player** (one of): `afplay` (built into macOS), `mpv`, `ffplay`, or `mpg123`
 - **[jq](https://jqlang.github.io/jq/)**: JSON processor
 - **OpenRouter API key**: Set `OPENROUTER_API_KEY` in your environment or a `.env` file
 
