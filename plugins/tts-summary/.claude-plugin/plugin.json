@@ -1,7 +1,7 @@
 {
   "name": "tts-summary",
   "description": "Speaks a one-sentence TTS summary of what Claude did after each task using edge-tts",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": {
     "name": "Sean O'Reilly"
   }

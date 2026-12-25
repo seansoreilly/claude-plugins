@@ -52,8 +52,9 @@ fi
 
 # Build the API request - ask haiku for a one-sentence spoken summary
 PAYLOAD=$(jq -n --arg msg "$LAST_MSG" '{
-  model: "anthropic/claude-3.5-haiku",
+  model: "anthropic/claude-haiku-5.5",
   max_tokens: 120,
+  reasoning: {enabled: false},
   messages: [{
     role: "user",
     content: ("Summarise what was done and the outcome in ONE short sentence for a text-to-speech readout. Be concise and natural. Speak as if you did the work (use \"I\"). Include the result or outcome. Do not use markdown, code blocks, or special characters. Here is the assistant message:\n\n" + $msg)
